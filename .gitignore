@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+cae_env/
+venv/
+
+# Large dataset files
+*.csv
+*.tar.gz
+
+
+# OS files
+.DS_Store
